@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    background-color: #AFEEEE;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.card {
+    background-color: #ffffff;
+    width: 320px;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.profile-pic {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid #333333;
+    margin-bottom: 20px;
+}
+.name {
+    font-size: 22px;
+    color: #222222;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+.job-title {
+    font-size: 14px;
+    color: #777777;
+    margin-bottom: 8px;
+}
+.location {
+    font-size: 14px;
+    color: #777777;
+    margin-bottom: 25px;
+}
+.buttons {
+    display: flex;
+    gap: 15px;
+    width: 100%;
+    justify-content: center;
+}
+.btn {
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+.btn-follow {
+    background-color: #007bff;
+    color: #ffffff;
+    border: 1px solid #007bff;
+}
+.btn-follow:hover {
+    background-color: #0069d9;
+}
+.btn-message {
+    background-color: #ffffff;
+    color: #007bff;
+    border: 1px solid #007bff;
+}
+.btn-message:hover {
+    background-color: #f0f7ff;
+}
